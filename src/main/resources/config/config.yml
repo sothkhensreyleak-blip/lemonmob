@@ -1,0 +1,6 @@
+settings:
+  auto-small-caps: true
+  rgb-gradient-support: true
+  max-mobs-per-world: 150
+  cleanup-interval-seconds: 300
+  spawner-tick-seconds: 5

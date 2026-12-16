@@ -1,0 +1,12 @@
+name: LemonMob
+version: '1.0.0'
+main: com.lemonmob.LemonMob
+api-version: '1.21'
+authors: [qeiwt]
+description: Custom Mob and Boss plugin supporting all Minecraft effects, skills, RGB gradients, and Small Caps.
+
+commands:
+  mob:
+    description: Main command for LemonMob
+    usage: /mob <spawn|spawnat|setspawn|delspawn|spawnlist|setrange|setamount|item|list|info|killall|reload>
+    permission: lemonmob.admin

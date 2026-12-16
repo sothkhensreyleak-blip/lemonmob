@@ -1,0 +1,10 @@
+DungeonBossSpawn:
+  Mob: "KingSkeleton"
+  World: "world"
+  Coordinates:
+    x: 120.5
+    y: 65.0
+    z: -340.5
+  Radius: 5.0
+  MaxMobs: 1
+  Cooldown: 600
