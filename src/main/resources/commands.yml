@@ -1,0 +1,17 @@
+main-command: "mob"
+
+usage:
+  spawn: "/mob spawn <mob_id> [amount]"
+  spawnat: "/mob spawnat <mob_id> <world> <x> <y> <z> [amount]"
+  setspawn: "/mob setspawn <spawn_name> <mob_id> [radius] [interval_seconds] [min_per_wave] [max_per_wave]"
+  delspawn: "/mob delspawn <spawn_name>"
+  spawnlist: "/mob spawnlist"
+  setrange: "/mob setrange <mob_id> <view|chase|attack> <blocks>"
+  setamount: "/mob setamount <mob_id> <min> <max>"
+  setinterval: "/mob setinterval <spawn_name> <seconds_or_Xm>"
+  setbatch: "/mob setbatch <spawn_name> <min> <max>"
+  item: "/mob item <item_id> [amount] [player]"
+  list: "/mob list"
+  info: "/mob info <mob_id>"
+  killall: "/mob killall [mob_id|all]"
+  reload: "/mob reload"

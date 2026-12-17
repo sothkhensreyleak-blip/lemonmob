@@ -1,0 +1,7 @@
+Pepper:
+  Material: RED_DYE
+  Display: "&cPepper"
+  Lore:
+    - "&7A spicy ingredient dropped by zombies"
+  Enchantments: []
+  Unbreakable: false

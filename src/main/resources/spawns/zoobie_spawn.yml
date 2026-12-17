@@ -1,0 +1,12 @@
+ZoobieSpawner:
+  Mob: "ZOOBIE"
+  World: "world"
+  Coordinates:
+    x: 0.0
+    y: 64.0
+    z: 0.0
+  Radius: 5.0
+  IntervalSeconds: 10
+  SpawnPerWaveMin: 2
+  SpawnPerWaveMax: 5
+  MaxMobs: 50

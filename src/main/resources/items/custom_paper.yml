@@ -1,0 +1,9 @@
+custom_paper:
+  Material: PAPER
+  Display: "<gradient:#42FF00:#4BFF66:#8AFF9B><b>ZOOBIE BOSS</b></gradient>"
+  Lore:
+    - "&7TRADE PET"
+    - "&7GRADE: E"
+  Enchantments:
+    - "MENDING:1"
+  Unbreakable: false

@@ -1,0 +1,10 @@
+ZombieSpawn:
+  Mob: "Zombie"
+  World: "world"
+  Coordinates:
+    x: 0.0
+    y: 64.0
+    z: 0.0
+  Radius: 5.0
+  MaxMobs: 3
+  Cooldown: 120

@@ -1,0 +1,35 @@
+ZOOBIE:
+  Type: ZOMBIE
+  Display: "<b><gradient:#42FF00:#4BFF66:#8AFF9B>ZOOBIE BOSS</gradient></b>"
+  Health: 35.0
+  Damage: 13.0
+  MovementSpeed: 0.32
+  KnockbackResistance: 0.2
+  ViewRange: 100.0
+  ChaseRange: 100.0
+  AttackRange: 2.5
+  MinAmount: 1
+  MaxAmount: 10
+  Equipment:
+    Helmet: "DIAMOND_HELMET"
+  Effects: []
+  Skills:
+    - skill: "HEAL{amount=35}"
+      trigger: "onTimer:60"
+      chance: 1.0
+  Drops:
+    - item: "custom_paper"
+      amount: 1
+      chance: 0.05
+    - item: "NETHERITE_SCRAP"
+      amount: 1
+      chance: 0.1
+    - item: "GOLDEN_APPLE"
+      amount: 1
+      chance: 0.1
+    - item: "ENCHANTED_GOLDEN_APPLE"
+      amount: 1
+      chance: 0.09
+    - item: "EXPERIENCE_BOTTLE"
+      amount: 10
+      chance: 1.0

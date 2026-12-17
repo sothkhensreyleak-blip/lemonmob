@@ -1,0 +1,24 @@
+Zombie:
+  Type: ZOMBIE
+  Display: "<gradient:#55FF55:#00AA00>ZOMBIE</gradient>"
+  Health: 60.0
+  Damage: 8.0
+  MovementSpeed: 0.26
+  KnockbackResistance: 0.2
+  ViewRange: 24.0
+  ChaseRange: 20.0
+  AttackRange: 2.5
+  MinAmount: 1
+  MaxAmount: 3
+  Equipment:
+    MainHand: "Pepper"
+    Helmet: "IRON_HELMET"
+    Chestplate: "IRON_CHESTPLATE"
+    Leggings: "IRON_LEGGINGS"
+    Boots: "IRON_BOOTS"
+  Effects: []
+  Skills: []
+  Drops:
+    - item: "Pepper"
+      amount: 1
+      chance: 1.0
